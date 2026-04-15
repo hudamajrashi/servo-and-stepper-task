@@ -27,8 +27,8 @@ This project demonstrates:
 
 ## Project Images
 
-![5 Servo Moving](./5-servo-moving.png)
 ![5 Servo](./5-servo.png)
+![5 Servo Moving](./5-servo-moving.png)
 
 ---
 
